@@ -27,7 +27,6 @@ public class Program {
         Position position3 = new Position();
         position3.id = 3;
         position3.name = Position.PositionName.PM;
-
         Account account1 = new Account();
         account1.id = 1;
         account1.email = "account1@gmail.com";
@@ -164,5 +163,32 @@ public class Program {
         ExamQuestion examQuestion3 = new ExamQuestion();
         examQuestion3.exam = exam3;
         examQuestion3.question = question3;
+
+        Account accountA1 = new Account();
+        accountA1.group = new Group[]{group1, group2};
+        accountA1.department = department1;
+        accountA1.position = position1;
+        accountA1.fullName = "Nguyen Van A";
+        accountA1.email = "nguyenvana@example.com";
+        accountA1.username = "nguyenvana";
+// câu 1:
+        if (account1.department == null){
+            System.out.println("Nhân viên này chưa có phòng ban");
+        }
+        else {
+            System.out.println("Phòng ban của nhân viên này là: " + account1.department.name);
+        }
+
+        // câu 2:
+        if(accountA1.group == null){
+            System.out.println("Nhân viên này chưa có group");
+        }
+        else {
+            System.out.println("Group của nhân viên này là: ");
+            for (Group group : accountA1.group) {
+                System.out.println("- " + group.name);
+            }
+        }
     }
+
 }
