@@ -10,7 +10,7 @@ public class Account {
     Department department;
     Position position;
     LocalDateTime createDate;
-
+    Group group[];
 //    public Account(int id, String email, String username, String fullName,
 //                   Department department, Position position, LocalDateTime createDate) {
 //        this.id = id;
