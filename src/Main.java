@@ -3,8 +3,7 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        System.out.print("nhập vô: ");
-        scanner.nextInt();
+        float a = (float)115/6;
+        System.out.println(a);
     }
 }
